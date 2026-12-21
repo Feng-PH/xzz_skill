@@ -1,0 +1,13 @@
+interface:
+  display_name: 定格手书 · 漫改短剧
+  short_description: 以少帧精绘定格、正比与 Q 版画风反差、上下双格对称 POV 与漫画梗字编排 10–22 秒高张力 2D 短动画
+  default_prompt: 用 $pose-cut-animatic 根据我的角色和脑洞设计一版 2D 定格手书分镜方案，给出所需关键插画清单、画风反差节点、分屏锚点、字幕与后期节奏。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
